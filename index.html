@@ -373,6 +373,14 @@ DUY ANH ECO RETREAT
 <span class="number">26</span> ONSEN
 </div>
 
+<div class="scene" onclick="goScene(27)">
+    <span class="number">27</span> BIỆT THỰ RỪNG 1
+</div>
+
+<div class="scene" onclick="goScene(28)">
+    <span class="number">28</span> BIỆT THỰ RỪNG 2
+</div>
+    
 </div>
 
 
@@ -410,14 +418,16 @@ const names = [
     "ECO BAZAAR 1",
     "ECO BAZAAR 2",
     "CỔNG VÀO",
-    "ONSEN"
+    "ONSEN",
+    "BIỆT THỰ RỪNG 1",
+    "BIỆT THỰ RỪNG 2"
 ];
 
 
 const scenes = {};
 
 
-for (let i = 1; i <= 26; i++) {
+for (let i = 1; i <= 28; i++) {
 
     const number =
         String(i).padStart(2, "0");
